@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "fdi-toolkit"
+version = "0.1.0"
+description = "Compute Factor Deployability Index signals and validate FDI slow-line future-IC separation."
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "BUSL-1.1"}
+authors = [
+  {name = "FDI Research Project"}
+]
+dependencies = [
+  "numpy>=1.24",
+  "pandas>=2.0"
+]
+keywords = ["factor investing", "IC", "factor health", "deployability", "FDI"]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0"
+]
+
+[project.scripts]
+fdi-toolkit = "fdi_toolkit.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

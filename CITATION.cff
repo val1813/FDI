@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+title: "FDI Toolkit: Factor Deployability Index Implementation"
+message: "If you use this software, please cite the archived release DOI and the accompanying paper."
+type: software
+authors:
+  - name: "FDI Research Project"
+version: "0.1.0"
+date-released: "2026-06-27"
+license: "BUSL-1.1"
+repository-code: "https://github.com/REPLACE_WITH_REPOSITORY/fdi-toolkit"
+abstract: "Source-available implementation for computing Factor Deployability Index scores and validating FDI slow-line future-IC separation in user-supplied factor panels."
